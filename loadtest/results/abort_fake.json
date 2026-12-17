@@ -1,0 +1,36 @@
+{
+  "profile": "abort",
+  "params": {
+    "rate_rps": 1.0,
+    "requests_per_minute": 60.0,
+    "duration_seconds": 15.0,
+    "count": 15,
+    "abort_after_first_token": true
+  },
+  "total_requests": 15,
+  "http_200": 15,
+  "http_429": 0,
+  "other_errors": 0,
+  "done_ok": 0,
+  "aborted": 15,
+  "fallback_done": 0,
+  "errors_by_code": {},
+  "first_event_ms": {
+    "p50": 18.64,
+    "p95": 31.34,
+    "max": 45.37
+  },
+  "ttft_ms": {
+    "p50": 1556.4,
+    "p95": 1568.82,
+    "max": 1575.8
+  },
+  "total_ms": {
+    "p50": 1556.4,
+    "p95": 1568.83,
+    "max": 1575.81
+  },
+  "measured_at": "2026-12-17T09:07:20+00:00",
+  "base_url": "http://127.0.0.1:8011",
+  "runner": "python-httpx"
+}

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+backend/.env
+
+# Локальные данные и сборки
+backend/data/app.db
+backend/data/app.db-*
+backend/data/*.db
+backend/static/
+frontend/node_modules/
+frontend/dist/
+loadtest/results/*.local.json
+
+# Модели и кэши
+models/
+.cache/
+
+# Системное
+.DS_Store
+Thumbs.db

@@ -1,0 +1,36 @@
+{
+  "profile": "burst",
+  "params": {
+    "rate_rps": 2.0,
+    "requests_per_minute": 120.0,
+    "duration_seconds": 30.0,
+    "count": 60,
+    "abort_after_first_token": false
+  },
+  "total_requests": 60,
+  "http_200": 60,
+  "http_429": 0,
+  "other_errors": 0,
+  "done_ok": 60,
+  "aborted": 0,
+  "fallback_done": 0,
+  "errors_by_code": {},
+  "first_event_ms": {
+    "p50": 24.63,
+    "p95": 38.92,
+    "max": 54.56
+  },
+  "ttft_ms": {
+    "p50": 11077.76,
+    "p95": 19588.03,
+    "max": 20540.07
+  },
+  "total_ms": {
+    "p50": 12063.06,
+    "p95": 20545.03,
+    "max": 21486.46
+  },
+  "measured_at": "2026-12-17T09:07:04+00:00",
+  "base_url": "http://127.0.0.1:8011",
+  "runner": "python-httpx"
+}

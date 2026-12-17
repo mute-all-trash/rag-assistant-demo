@@ -1,0 +1,6 @@
+fastapi==0.168.1
+uvicorn==0.58.0
+httpx==0.29.0
+pydantic==2.14.4
+numpy==2.5.5
+sqlite-vec==0.1.9

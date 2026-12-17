@@ -1,0 +1,10 @@
+{
+  "embedder": "hash:hash-v1",
+  "reranker": "lexical",
+  "total_questions": 50,
+  "answerable_total": 40,
+  "hit_at_5": 1.0,
+  "refusal_total": 10,
+  "refusal_accuracy": 1.0,
+  "failures": []
+}

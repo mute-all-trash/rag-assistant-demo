@@ -1,0 +1,354 @@
+{
+  "questions": [
+    {
+      "id": "tariffs/tariff-plans",
+      "question": "Сколько заявок в месяц входит в тариф Team?",
+      "expected_doc_id": "tariffs",
+      "expected_anchor": "tariff-plans",
+      "expect_refusal": false
+    },
+    {
+      "id": "tariffs/storage-limits",
+      "question": "Сколько места для вложений включено в тариф Basic?",
+      "expected_doc_id": "tariffs",
+      "expected_anchor": "storage-limits",
+      "expect_refusal": false
+    },
+    {
+      "id": "roles/roles-matrix",
+      "question": "Какая роль может удалять заявки?",
+      "expected_doc_id": "roles",
+      "expected_anchor": "roles-matrix",
+      "expect_refusal": false
+    },
+    {
+      "id": "roles/guest-access",
+      "question": "Сколько гостей можно пригласить по гостевому доступу?",
+      "expected_doc_id": "roles",
+      "expected_anchor": "guest-access",
+      "expect_refusal": false
+    },
+    {
+      "id": "api-errors/error-codes",
+      "question": "Что означает код ошибки POLKA-4091?",
+      "expected_doc_id": "api-errors",
+      "expected_anchor": "error-codes",
+      "expect_refusal": false
+    },
+    {
+      "id": "api-errors/http-statuses",
+      "question": "Какой HTTP-статус возвращается при ошибке валидации полей?",
+      "expected_doc_id": "api-errors",
+      "expected_anchor": "http-statuses",
+      "expect_refusal": false
+    },
+    {
+      "id": "webhooks/webhook-retries",
+      "question": "Сколько попыток доставки вебхука делает Полка?",
+      "expected_doc_id": "webhooks",
+      "expected_anchor": "webhook-retries",
+      "expect_refusal": false
+    },
+    {
+      "id": "webhooks/webhook-signature",
+      "question": "В каком заголовке передаётся подпись вебхука?",
+      "expected_doc_id": "webhooks",
+      "expected_anchor": "webhook-signature",
+      "expect_refusal": false
+    },
+    {
+      "id": "email/mailbox-setup",
+      "question": "На каком порту подключается IMAP при настройке почты?",
+      "expected_doc_id": "email",
+      "expected_anchor": "mailbox-setup",
+      "expect_refusal": false
+    },
+    {
+      "id": "email/mail-attachments",
+      "question": "Какой максимальный размер вложения принимается в письме?",
+      "expected_doc_id": "email",
+      "expected_anchor": "mail-attachments",
+      "expect_refusal": false
+    },
+    {
+      "id": "sla/sla-first-response",
+      "question": "Какое время первого ответа по SLA на тарифе Team?",
+      "expected_doc_id": "sla",
+      "expected_anchor": "sla-first-response",
+      "expect_refusal": false
+    },
+    {
+      "id": "sla/sla-escalation",
+      "question": "Когда запускается эскалация заявки по SLA?",
+      "expected_doc_id": "sla",
+      "expected_anchor": "sla-escalation",
+      "expect_refusal": false
+    },
+    {
+      "id": "export/export-formats",
+      "question": "В каких форматах доступен экспорт заявок?",
+      "expected_doc_id": "export",
+      "expected_anchor": "export-formats",
+      "expect_refusal": false
+    },
+    {
+      "id": "export/export-window",
+      "question": "Сколько действует ссылка на скачивание экспорта?",
+      "expected_doc_id": "export",
+      "expected_anchor": "export-window",
+      "expect_refusal": false
+    },
+    {
+      "id": "attachments/attachment-limits",
+      "question": "Сколько файлов можно прикрепить к одной заявке?",
+      "expected_doc_id": "attachments",
+      "expected_anchor": "attachment-limits",
+      "expect_refusal": false
+    },
+    {
+      "id": "attachments/virus-scan",
+      "question": "Что происходит с заражённым вложением?",
+      "expected_doc_id": "attachments",
+      "expected_anchor": "virus-scan",
+      "expect_refusal": false
+    },
+    {
+      "id": "notifications/notification-channels",
+      "question": "Какие каналы уведомлений поддерживаются?",
+      "expected_doc_id": "notifications",
+      "expected_anchor": "notification-channels",
+      "expect_refusal": false
+    },
+    {
+      "id": "notifications/digest",
+      "question": "Во сколько приходит ежедневный дайджест?",
+      "expected_doc_id": "notifications",
+      "expected_anchor": "digest",
+      "expect_refusal": false
+    },
+    {
+      "id": "audit/audit-events",
+      "question": "Какие действия попадают в журнал аудита?",
+      "expected_doc_id": "audit",
+      "expected_anchor": "audit-events",
+      "expect_refusal": false
+    },
+    {
+      "id": "audit/audit-retention",
+      "question": "Сколько дней хранится журнал аудита на тарифе Team?",
+      "expected_doc_id": "audit",
+      "expected_anchor": "audit-retention",
+      "expect_refusal": false
+    },
+    {
+      "id": "search/search-syntax",
+      "question": "Какой фильтр показывает заявки, назначенные на текущего пользователя?",
+      "expected_doc_id": "search",
+      "expected_anchor": "search-syntax",
+      "expect_refusal": false
+    },
+    {
+      "id": "search/search-index-lag",
+      "question": "Какова задержка обновления поискового индекса?",
+      "expected_doc_id": "search",
+      "expected_anchor": "search-index-lag",
+      "expect_refusal": false
+    },
+    {
+      "id": "automations/automation-triggers",
+      "question": "При каких событиях срабатывает правило автоматизации?",
+      "expected_doc_id": "automations",
+      "expected_anchor": "automation-triggers",
+      "expect_refusal": false
+    },
+    {
+      "id": "automations/automation-limits",
+      "question": "Сколько правил автоматизации можно создать на аккаунте?",
+      "expected_doc_id": "automations",
+      "expected_anchor": "automation-limits",
+      "expect_refusal": false
+    },
+    {
+      "id": "macros/macros-variables",
+      "question": "Какая переменная подставляет имя клиента в макрос?",
+      "expected_doc_id": "macros",
+      "expected_anchor": "macros-variables",
+      "expect_refusal": false
+    },
+    {
+      "id": "macros/macros-actions",
+      "question": "Какие действия может выполнить макрос?",
+      "expected_doc_id": "macros",
+      "expected_anchor": "macros-actions",
+      "expect_refusal": false
+    },
+    {
+      "id": "api-keys/api-key-scopes",
+      "question": "Какая область API-ключа разрешает отзывать другие ключи?",
+      "expected_doc_id": "api-keys",
+      "expected_anchor": "api-key-scopes",
+      "expect_refusal": false
+    },
+    {
+      "id": "api-keys/api-key-rotation",
+      "question": "Сколько часов работает старый API-ключ после ротации?",
+      "expected_doc_id": "api-keys",
+      "expected_anchor": "api-key-rotation",
+      "expect_refusal": false
+    },
+    {
+      "id": "api-rate-limits/api-rate-limit",
+      "question": "Сколько запросов в минуту разрешено одному API-ключу?",
+      "expected_doc_id": "api-rate-limits",
+      "expected_anchor": "api-rate-limit",
+      "expect_refusal": false
+    },
+    {
+      "id": "api-rate-limits/api-pagination",
+      "question": "Сколько записей возвращается на одной странице API?",
+      "expected_doc_id": "api-rate-limits",
+      "expected_anchor": "api-pagination",
+      "expect_refusal": false
+    },
+    {
+      "id": "backups/backup-frequency",
+      "question": "В какое время создаётся ежедневная резервная копия?",
+      "expected_doc_id": "backups",
+      "expected_anchor": "backup-frequency",
+      "expect_refusal": false
+    },
+    {
+      "id": "backups/backup-restore",
+      "question": "Сколько времени занимает восстановление из резервной копии?",
+      "expected_doc_id": "backups",
+      "expected_anchor": "backup-restore",
+      "expect_refusal": false
+    },
+    {
+      "id": "billing/billing-invoices",
+      "question": "Когда формируется счёт на оплату?",
+      "expected_doc_id": "billing",
+      "expected_anchor": "billing-invoices",
+      "expect_refusal": false
+    },
+    {
+      "id": "billing/billing-refund",
+      "question": "В течение какого срока возможен возврат средств?",
+      "expected_doc_id": "billing",
+      "expected_anchor": "billing-refund",
+      "expect_refusal": false
+    },
+    {
+      "id": "imports/import-csv",
+      "question": "Сколько заявок можно импортировать из CSV за один запуск?",
+      "expected_doc_id": "imports",
+      "expected_anchor": "import-csv",
+      "expect_refusal": false
+    },
+    {
+      "id": "imports/import-mapping",
+      "question": "Какие поля обязательны при импорте CSV?",
+      "expected_doc_id": "imports",
+      "expected_anchor": "import-mapping",
+      "expect_refusal": false
+    },
+    {
+      "id": "business-hours/business-hours",
+      "question": "Какие часы рабочего времени действуют по умолчанию?",
+      "expected_doc_id": "business-hours",
+      "expected_anchor": "business-hours",
+      "expect_refusal": false
+    },
+    {
+      "id": "business-hours/holiday-calendar",
+      "question": "Из какого формата файла можно импортировать календарь праздников?",
+      "expected_doc_id": "business-hours",
+      "expected_anchor": "holiday-calendar",
+      "expect_refusal": false
+    },
+    {
+      "id": "sso/saml-setup",
+      "question": "Какой адрес ACS используется при настройке SAML?",
+      "expected_doc_id": "sso",
+      "expected_anchor": "saml-setup",
+      "expect_refusal": false
+    },
+    {
+      "id": "sso/scim-provisioning",
+      "question": "В течение какого времени снимается доступ после отключения пользователя в SCIM?",
+      "expected_doc_id": "sso",
+      "expected_anchor": "scim-provisioning",
+      "expect_refusal": false
+    },
+    {
+      "id": "unanswerable/1",
+      "question": "Есть ли у сервиса приложение для Apple Watch?",
+      "expected_doc_id": null,
+      "expected_anchor": null,
+      "expect_refusal": true
+    },
+    {
+      "id": "unanswerable/2",
+      "question": "Как настроить интеграцию с 1С:Предприятие?",
+      "expected_doc_id": null,
+      "expected_anchor": null,
+      "expect_refusal": true
+    },
+    {
+      "id": "unanswerable/3",
+      "question": "Сколько стоит отправка SMS в Казахстане?",
+      "expected_doc_id": null,
+      "expected_anchor": null,
+      "expect_refusal": true
+    },
+    {
+      "id": "unanswerable/4",
+      "question": "Поддерживается ли офлайн-режим?",
+      "expected_doc_id": null,
+      "expected_anchor": null,
+      "expect_refusal": true
+    },
+    {
+      "id": "unanswerable/5",
+      "question": "Как перенести данные из Zendesk?",
+      "expected_doc_id": null,
+      "expected_anchor": null,
+      "expect_refusal": true
+    },
+    {
+      "id": "unanswerable/6",
+      "question": "Есть ли встроенный AI-суммаризатор переписки?",
+      "expected_doc_id": null,
+      "expected_anchor": null,
+      "expect_refusal": true
+    },
+    {
+      "id": "unanswerable/7",
+      "question": "Какие требования к видеокарте для локальной установки?",
+      "expected_doc_id": null,
+      "expected_anchor": null,
+      "expect_refusal": true
+    },
+    {
+      "id": "unanswerable/8",
+      "question": "Сколько стоит корпоративный план для 500 сотрудников?",
+      "expected_doc_id": null,
+      "expected_anchor": null,
+      "expect_refusal": true
+    },
+    {
+      "id": "unanswerable/9",
+      "question": "Есть ли тёмная тема в мобильном приложении?",
+      "expected_doc_id": null,
+      "expected_anchor": null,
+      "expect_refusal": true
+    },
+    {
+      "id": "unanswerable/10",
+      "question": "Как настроить SIP-телефонию?",
+      "expected_doc_id": null,
+      "expected_anchor": null,
+      "expect_refusal": true
+    }
+  ]
+}
